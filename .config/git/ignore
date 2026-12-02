@@ -27,3 +27,7 @@ mise.local.toml
 
 # for secrets used by mise sops plugin
 .secrets.json
+
+# for Mavis
+.parallel_rspec
+
